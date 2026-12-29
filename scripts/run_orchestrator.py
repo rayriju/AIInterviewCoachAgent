@@ -24,7 +24,7 @@ VERIFIER_MD = ROOT / ".agents" / "agents" / "interview-verifier.md"
 
 IST = timezone(timedelta(hours=5, minutes=30))
 TODAY = datetime.now(IST).strftime("%Y-%m-%d")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-pro")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
 
 def read_text(path: Path) -> str:
